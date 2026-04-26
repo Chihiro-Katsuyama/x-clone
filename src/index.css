@@ -1,0 +1,20 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 16px;
+  color: #0f1419;
+  background: #fff;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+input, textarea, button {
+  font-family: inherit;
+  font-size: inherit;
+}
